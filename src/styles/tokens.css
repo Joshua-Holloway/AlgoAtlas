@@ -1,0 +1,21 @@
+:root {
+  color-scheme: dark;
+  --background: #0b1324;
+  --sidebar: #0f1b2d;
+  --surface: #122035;
+  --surface-raised: #182a41;
+  --border: #283b53;
+  --primary: #2dd4bf;
+  --primary-hover: #5eead4;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --active: #f59e0b;
+  --success: #22c55e;
+  --error: #ef4444;
+  --foundation: #a5b4fc;
+  --sidebar-width: 248px;
+  --header-height: 64px;
+  --radius: 8px;
+  --font-ui: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+}
