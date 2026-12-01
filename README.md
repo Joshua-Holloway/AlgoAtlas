@@ -1,32 +1,24 @@
-# React + TypeScript + Vite
+# AlgoAtlas
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Explore. Understand. Implement.
 
-Currently, two official plugins are available:
+An interactive computer science learning project for exploring foundations, data structures and algorithms. The initial React/TypeScript foundation includes a responsive developer-style navigation, topic catalogue, search, and reusable lesson template. The educational implementations and visualisations will be authored incrementally.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Development
 
-## React Compiler
+Install dependencies with `npm ci`, then run `npm run dev`. Use the local URL printed by Vite.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- `npm run build`: TypeScript check and production build
+- `npm run lint`: Oxlint
+- `npm run preview`: preview the production build
 
-## Expanding the Oxlint configuration
+## Project documentation
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+- [Architecture](docs/architecture.md)
+- [Design system](docs/design-system.md)
+- [Adding topic pages](docs/adding-pages.md)
+- [Roadmap](docs/roadmap.md)
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+## Status
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+The site foundation is under development. The catalogue distinguishes planned lessons from available content. Algorithms, tests, execution traces, interactive tools and hosting will be added as separate milestones.
