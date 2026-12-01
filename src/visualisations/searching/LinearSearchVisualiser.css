@@ -1,0 +1,139 @@
+.ls-visualiser {
+  display: grid;
+  gap: 24px;
+}
+
+.ls-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 120px auto;
+  gap: 12px;
+  align-items: end;
+}
+
+.ls-field {
+  display: grid;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.ls-field input {
+  width: 100%;
+  min-width: 0;
+  padding: 10px 12px;
+  color: var(--text);
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.ls-array {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 24px 0;
+}
+
+.ls-cell {
+  display: grid;
+  gap: 4px;
+  min-width: 64px;
+  max-width: 100%;
+  padding: 12px 10px;
+  text-align: center;
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.ls-value {
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 20px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.ls-index,
+.ls-cell-status {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.ls-checked {
+  opacity: 0.65;
+}
+
+.ls-current {
+  border-color: var(--active);
+  background: #78350f;
+}
+
+.ls-current .ls-cell-status {
+  color: var(--active);
+}
+
+.ls-found {
+  border-color: var(--success);
+  background: #14532d;
+}
+
+.ls-found .ls-cell-status {
+  color: var(--success);
+}
+
+.ls-controls {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ls-controls button:disabled {
+  opacity: 0.4;
+}
+
+.ls-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 12px;
+}
+
+.ls-metric {
+  display: grid;
+  gap: 6px;
+  padding: 14px;
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.ls-metric span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.ls-metric strong {
+  color: var(--primary);
+  font-family: var(--font-mono);
+  font-size: 22px;
+}
+
+.ls-message {
+  padding: 14px;
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.ls-error {
+  color: var(--error);
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .ls-form {
+    grid-template-columns: 1fr;
+  }
+}
